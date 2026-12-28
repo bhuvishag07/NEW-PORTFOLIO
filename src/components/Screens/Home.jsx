@@ -330,7 +330,13 @@ export default function Home({ onNavigate, onOpenProject }) {
 
                 <div className="card-body" style={{ display: 'flex', flexDirection: 'column', flex: 1, gap: '12px' }}>
                   {/* Small subject-matter visual preview */}
-                  <ProjectPreview projectId={project.id} category={project.category} height={100} />
+                  <ProjectPreview
+                    projectId={project.id}
+                    category={project.category}
+                    height={100}
+                    image={project.image}
+                    imageAlt={project.imageAlt}
+                  />
 
                   <div>
                     <p style={{ fontSize: '0.82rem', fontWeight: 600, color: 'var(--pastel-blue-text)', margin: '0 0 6px' }}>

@@ -265,7 +265,13 @@ export default function ProjectArchive({ onOpenProject }) {
                 {/* Card Body */}
                 <div className="card-body" style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: '12px' }}>
                   {/* Small Subject Matter Visual Preview */}
-                  <ProjectPreview projectId={project.id} category={project.category} height={105} />
+                  <ProjectPreview
+                    projectId={project.id}
+                    category={project.category}
+                    height={105}
+                    image={project.image}
+                    imageAlt={project.imageAlt}
+                  />
 
                   <div>
                     <p
@@ -294,18 +300,20 @@ export default function ProjectArchive({ onOpenProject }) {
                   </div>
 
                   {/* Technologies */}
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '5px', marginTop: 'auto' }}>
-                    {project.technologies.slice(0, 4).map((tech) => (
-                      <span key={tech} className="tech-tag">
-                        {tech}
-                      </span>
-                    ))}
-                    {project.technologies.length > 4 && (
-                      <span className="tech-tag" style={{ color: 'var(--pastel-blue-text)' }}>
-                        +{project.technologies.length - 4}
-                      </span>
-                    )}
-                  </div>
+                  {project.technologies && project.technologies.length > 0 && (
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '5px', marginTop: 'auto' }}>
+                      {project.technologies.slice(0, 4).map((tech) => (
+                        <span key={tech} className="tech-tag">
+                          {tech}
+                        </span>
+                      ))}
+                      {project.technologies.length > 4 && (
+                        <span className="tech-tag" style={{ color: 'var(--pastel-blue-text)' }}>
+                          +{project.technologies.length - 4}
+                        </span>
+                      )}
+                    </div>
+                  )}
 
                   {/* Actions & Links Bar */}
                   <div

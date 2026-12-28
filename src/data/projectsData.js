@@ -1,3 +1,7 @@
+import attendeaseImg from '../assets/projects/attendease.jpg';
+import libraryClusteringImg from '../assets/projects/library-clustering.jpg';
+import precisionworksImg from '../assets/projects/precisionworks.jpg';
+
 /**
  * Bhuvisha.exe - Verified Projects Inventory
  * 
@@ -458,5 +462,102 @@ export const VERIFIED_PROJECTS = [
       'Modular code structure across student.py, attendance.py, and chart.py'
     ],
     repoVerified: true
+  },
+  {
+    id: 'attendease',
+    title: 'Attendease',
+    subtitle: 'Full-Stack Development',
+    category: 'fullstack',
+    secondaryCategory: 'web',
+    featured: false,
+    hasCaseStudy: false,
+    status: 'Completed Full-Stack Project',
+    statusType: 'success',
+    repoUrl: 'https://github.com/bhuvishag07/AttendEase',
+    demoUrl: null,
+    image: attendeaseImg,
+    imageAlt: 'Attendease SaaS illustration showing two attendee profile cards linked by a matching connection indicator',
+    shortDescription: 'An attendee-matching project designed around connecting event attendees through a curated matching experience.',
+    technologies: [],
+    badge: 'Full-Stack Development',
+    highlights: [
+      'Connects event attendees through an interactive attendee-matching experience'
+    ],
+    repoVerified: true
+  },
+  {
+    id: 'library-member-clustering',
+    title: 'Library Member Clustering',
+    subtitle: 'Machine Learning | Unsupervised Learning',
+    category: 'ai-data',
+    secondaryCategory: 'systems',
+    featured: false,
+    hasCaseStudy: true,
+    status: 'Completed Machine Learning Project',
+    statusType: 'success',
+    repoUrl: 'https://github.com/bhuvishag07/Machine-Learning-Final-Project',
+    demoUrl: 'https://machine-learning-final-project-a6sgyhfv4prnhzsptv7fey.streamlit.app',
+    demoButtonLabel: 'Live Deployment',
+    image: libraryClusteringImg,
+    imageAlt: 'Library Member Clustering dashboard visual featuring a three-cluster PCA scatter plot and hierarchical clustering dendrogram',
+    shortDescription: 'An interactive machine learning project that groups library members into three clusters (k=3) based on their borrowing behaviour, library visits, late returns, and e-resource usage.',
+    technologies: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'Streamlit', 'Matplotlib', 'Seaborn'],
+    badge: 'Live Deployment Available',
+    highlights: [
+      'Agglomerative Hierarchical Clustering with StandardScaler feature scaling and Euclidean distance',
+      'Three clusters (k=3) supporting Ward, Complete, and Average linkage methods',
+      'Dendrogram visualisations and PCA-based cluster visualisation',
+      'Model evaluation, Interactive Linkage Lab, and multiple analytical visualisations'
+    ],
+    caseStudy: {
+      problem: 'Understanding diverse library member engagement patterns across borrowing behaviour, library visits, late returns, and e-resource usage requires structured unsupervised segmentation.',
+      solution: 'Built an interactive unsupervised machine learning project using Agglomerative Hierarchical Clustering (k=3) with StandardScaler, supporting Ward, Complete, and Average linkage methods, Euclidean distance, dendrogram visualisations, PCA-based cluster visualisation, model evaluation, and an Interactive Linkage Lab.',
+      verifiedModules: [
+        'Agglomerative Hierarchical Clustering (k=3)',
+        'StandardScaler Feature Scaling & Euclidean Distance',
+        'Ward, Complete & Average Linkage Methods',
+        'Dendrogram & PCA Cluster Visualisations',
+        'Interactive Linkage Lab',
+        'Model Evaluation & Analytical Visualisations'
+      ],
+      repoVerified: true
+    }
+  },
+  {
+    id: 'precisionworks',
+    title: 'PrecisionWorks',
+    subtitle: 'AI Tools | Prompt Engineering | Full-Stack AI Integration',
+    category: 'ai-data',
+    secondaryCategory: 'fullstack',
+    featured: false,
+    hasCaseStudy: true,
+    status: 'Completed AI Integration Project',
+    statusType: 'success',
+    repoUrl: 'https://github.com/bhuvishag07/PRECISION-WORKS-',
+    demoUrl: null,
+    image: precisionworksImg,
+    imageAlt: 'PrecisionWorks AI analytics workflow showing complaint cards routed through an AI analysis node into root-cause summary and charts',
+    shortDescription: 'An AI-powered Incident and Complaint Root-Cause Summariser designed to analyse customer and operational complaints, extract structured insights with Gemini, and identify underlying root causes.',
+    technologies: ['React', 'FastAPI', 'Python', 'Zapier', 'Gemini API'],
+    badge: 'Full-Stack AI',
+    highlights: [
+      'AI-powered complaint analysis, summarisation, and root-cause identification',
+      'React frontend integrated with a FastAPI backend and Zapier webhook-based automation',
+      'Gemini-powered information extraction designed around a 400-complaints-per-month use case',
+      '21/21 tests passed'
+    ],
+    caseStudy: {
+      problem: 'Analysing customer and operational complaints manually makes it difficult to consistently extract structured information and identify underlying root causes at scale.',
+      solution: 'Built PrecisionWorks as a practical full-stack AI integration combining a React frontend, FastAPI backend, Zapier webhook-based automation, and Gemini-powered information extraction designed around a 400-complaints-per-month use case, with 21/21 tests passed.',
+      verifiedModules: [
+        'AI-Powered Complaint Analysis & Summarisation',
+        'Root-Cause Identification',
+        'React Frontend & FastAPI Backend Integration',
+        'Zapier Webhook-Based Automation',
+        'Gemini-Powered Information Extraction',
+        '21/21 Tests Passed'
+      ],
+      repoVerified: true
+    }
   },
 ];

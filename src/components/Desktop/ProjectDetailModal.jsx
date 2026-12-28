@@ -162,7 +162,13 @@ export default function ProjectDetailModal({ project, onClose }) {
             <span style={{ fontFamily: 'var(--font-retro)', fontSize: '0.62rem', color: 'var(--text-muted)', display: 'block', marginBottom: '6px' }}>
               VISUAL SUBJECT PREVIEW
             </span>
-            <ProjectPreview projectId={project.id} category={project.category} height={120} />
+            <ProjectPreview
+              projectId={project.id}
+              category={project.category}
+              height={120}
+              image={project.image}
+              imageAlt={project.imageAlt}
+            />
           </div>
 
           {/* Plain-English Overview */}
@@ -205,21 +211,23 @@ export default function ProjectDetailModal({ project, onClose }) {
           )}
 
           {/* Technologies Used */}
-          <section>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '8px' }}>
-              <Cpu size={15} color="var(--pastel-blue-text)" />
-              <h2 style={{ fontFamily: 'var(--font-heading)', fontWeight: 700, fontSize: '0.92rem', color: 'var(--charcoal)', margin: 0 }}>
-                Technologies Used
-              </h2>
-            </div>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
-              {project.technologies.map((tech) => (
-                <span key={tech} className="tech-tag" style={{ background: '#ffffff', fontSize: '0.8rem', padding: '3px 10px' }}>
-                  {tech}
-                </span>
-              ))}
-            </div>
-          </section>
+          {project.technologies && project.technologies.length > 0 && (
+            <section>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '8px' }}>
+                <Cpu size={15} color="var(--pastel-blue-text)" />
+                <h2 style={{ fontFamily: 'var(--font-heading)', fontWeight: 700, fontSize: '0.92rem', color: 'var(--charcoal)', margin: 0 }}>
+                  Technologies Used
+                </h2>
+              </div>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+                {project.technologies.map((tech) => (
+                  <span key={tech} className="tech-tag" style={{ background: '#ffffff', fontSize: '0.8rem', padding: '3px 10px' }}>
+                    {tech}
+                  </span>
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* Features / Capabilities */}
           {(project.highlights || study.verifiedModules) && (

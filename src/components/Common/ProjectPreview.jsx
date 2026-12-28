@@ -6,9 +6,10 @@ import React from 'react';
  * Accurately represents the subject matter of each project without fabricating
  * fake screenshots or inventing capabilities.
  */
-export default function ProjectPreview({ projectId, category: _category, height = 110 }) {
+export default function ProjectPreview({ projectId, category: _category, height = 110, image, imageAlt }) {
   const containerStyle = {
-    height: `${height}px`,
+    height: image ? 'auto' : `${height}px`,
+    aspectRatio: image ? '16 / 9' : undefined,
     width: '100%',
     borderRadius: 'var(--radius-xs)',
     overflow: 'hidden',
@@ -20,6 +21,25 @@ export default function ProjectPreview({ projectId, category: _category, height 
     position: 'relative',
     userSelect: 'none'
   };
+
+  if (image) {
+    return (
+      <div style={containerStyle} className="project-preview-media">
+        <img
+          src={image}
+          alt={imageAlt || `${projectId} project visual preview`}
+          loading="lazy"
+          style={{
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            display: 'block',
+            transition: 'transform 0.28s ease'
+          }}
+        />
+      </div>
+    );
+  }
 
   switch (projectId) {
     case 'sentinel':
